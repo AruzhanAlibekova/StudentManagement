@@ -17,5 +17,7 @@ public class GradeService {
         return max;
     }
 
-    // gpa
+        public double calculateGPA(double score) {
+        return 0;
+    }
 }
