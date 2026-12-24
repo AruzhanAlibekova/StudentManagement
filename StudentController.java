@@ -8,7 +8,7 @@ public class StudentController {
     public static void main(String[] args) throws IOException {
         HttpServer server = HttpServer.create(new InetSocketAddress("localhost", 8080), 0);
 
-        // student endpoint
+                server.createContext("/student", e -> send(e, "S001 Aruzhan"));
 
         server.setExecutor(null);
 
