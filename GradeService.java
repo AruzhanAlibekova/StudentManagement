@@ -18,6 +18,6 @@ public class GradeService {
     }
 
         public double calculateGPA(double score) {
-        return 0;
+        return score;
     }
 }
