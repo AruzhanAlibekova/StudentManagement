@@ -6,7 +6,7 @@ import java.net.InetSocketAddress;
 
 public class StudentController {
     public static void main(String[] args) throws IOException {
-        HttpServer server = HttpServer.create(new InetSocketAddress("localhost", 8080), 0);
+        HttpServer server = HttpServer.create(new InetSocketAddress("localhost", 5055), 0);
 
                 server.createContext("/student", e -> send(e, "S001 Aruzhan"));
 
@@ -15,7 +15,7 @@ public class StudentController {
                 server.createContext("/grades", e -> send(e, "90, 85, 95"));
 
         server.start();
-        System.out.println("Server: http://localhost:8080");
+        System.out.println("Server: http://localhost:5055");
     }
 
     private static void send(HttpExchange e, String text) throws IOException {
