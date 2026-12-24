@@ -5,7 +5,11 @@ public class GradeService {
         return grades.length;
     }
 
-    // max
+        public double max(double[] grades) {
+        double max = 0;
+        for (double g : grades) if (g > max) max = g;
+        return max;
+    }
 
     // gpa
 }
