@@ -12,7 +12,7 @@ public class StudentController {
 
         server.setExecutor(null);
 
-        // grades endpoint
+                server.createContext("/grades", e -> send(e, "90, 85, 95"));
 
         server.start();
         System.out.println("Server: http://localhost:8080");
